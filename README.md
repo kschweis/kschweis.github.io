@@ -1512,3 +1512,17 @@ This visualization was created in R.
 This diagram is an extension of my project on migration and inequality.  This Tree Map is very similar to the Sankey Diagram I have in my project presentation, but it has some additional detail regarding the exact states within the gini categorization which movers are moving from into Colorado.  I think the Sankey Diagram is better which is why it is featured in my presentation.  The story of gini influenced migration is less clear here and I do not think the states add any particular value to the information at this point.
 
 This visualization was created in R with assistance from an AI bot.
+
+
+## Facets 
+
+<img width="1081" height="496" alt="Scatterplot_MPG (1)" src="https://github.com/user-attachments/assets/8be4d964-7bd2-4ed6-ab1c-a273ad8bd40d" />
+
+This is a simple graph created from the MPG data we used in class.  I made this graph toward the end of the semester just to test my skills and I realiezed I had not put a chart in my portfolio which utilizes facets and I thought this one turned out reasonably well.  I do feel that this graph could be better laid out and have more engaging aesthetics, and I was on my way to adding them but R kept jamming up and crashing.  So this is as far as I got.
+
+## Exploratory Line Charts
+
+<img width="986" height="498" alt="Migration and GDP (1)" src="https://github.com/user-attachments/assets/16945b86-6135-425a-8b31-75e92cf98ce8" />
+<img width="986" height="498" alt="Migration and Gini (1)" src="https://github.com/user-attachments/assets/70cc1d88-94c6-4ca2-afa1-da253438f7aa" />
+
+These charts are left overs from my project for this class.  They were part of my exploratory phase and do not really show anything interesting so it was recommended I remove and replace them in the presentation.  I thought they were interesting in that they showed minimal correlations between migration and the factors of equality and GDP, but that is not much of a story worth telling.  Fortunately, these charts were able to find a home here.
