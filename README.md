@@ -2,39 +2,54 @@
 
 #### dat2002
 
-[test](test_sankey_diagram.html)
 
-[Uploading test_sankey_diagram.html…]()
-
-<img width="1134" height="498" alt="Colorado Out Migration" src="https://github.com/user-attachments/assets/ee953628-4a8f-4e03-af11-e6f4ae5da4fc" />
-
-
-<img width="1134" height="498" alt="RFK_Wordcloud" src="https://github.com/user-attachments/assets/7f5d9de1-451c-48ec-9c45-f37320810723" />
-
-
-<img width="432" height="360" alt="diagram" src="https://github.com/user-attachments/assets/9ee5ba33-6ebe-4c4a-a2b7-8121fad9fe05" />
-
-
-<img width="1134" height="498" alt="Unemployment_Party" src="https://github.com/user-attachments/assets/a6965694-132a-4183-9772-7de8c917a9a3" />
-
-
-## Entry 1 HW 4 1/2: US vs. World Gini Coefficient
+## HW 4 1/2: US vs. World Gini Coefficient
 ![Visualization 1](/Rplot.png)
 
 This was a test chart to get the feel of GitHub and make sure I could actually upload something.  Obviously a lot is wrong with this chart from color use to labels and the information in general.  But like I said, this was a first attempt at creating a GitHub page and I am pretty excited to continue on and learn more as well as create my own graphics from data I care about.
 
-## Entry 2 HW 4 2/2: Wealth Needed to Buy a Home
+
+## HW 4 2/2: Wealth Needed to Buy a Home
 <img width="2340" height="1300" alt="quarterly_mortgage_payments" src="https://github.com/user-attachments/assets/4995a93c-0690-4206-8859-132c336fc339" />
 
 This was a test image created in RStudio using the AI Perplexity.  It keeps with our previous theme of housing and shows how much more wealth is needed to by a house in 2026 than in 1981.
 
-## Entry 3 HW 6 1/2: Texas Precipitation by County
+
+## A Terrible Colorado Migration Map
+
+<img width="1134" height="498" alt="Colorado Out Migration" src="https://github.com/user-attachments/assets/ee953628-4a8f-4e03-af11-e6f4ae5da4fc" />
+
+I made this chart the first day we started working with migration data and choropleths.  I was running low on time toward the end of class to produce any sort of graph and I thought it would be humorous to produce a chart of Colorado stating displaying migration out of Colorado.  Obviously the entire state would be filled in with the same color making it not the most useful, but possibly humorous, take on the data.  I was inspired by an account I follow called "Terrible Maps" who only produce useless and humorous map based content.  In the next iteration of this map, the latitude, longitude, and gray background should be removed to improve this "Terrible Map" 
+
+
+## RFK Word Cloud
+
+<img width="1134" height="498" alt="RFK_Wordcloud" src="https://github.com/user-attachments/assets/7f5d9de1-451c-48ec-9c45-f37320810723" />
+
+This was the only word cloud visualization I produced this semester.  Truthfully, it was not my favorite.  I did not find the information visualized to be very informative in that it truly fails to capture the lofty and inspiring rhetoric associated with RFK.  In order to determine if this was an issue with this particular speech, or an issue word clouds face more broadly, I created several cursory word clouds from famous Fascist speeches.  I thought that surely a speech there would have dramatic and repetitive word usage. However, those word clouds were underwhelming as well which leads me to conclude that word clouds have trouble capturing the essence or powerful orators.  To improve this chart I would add contextual information such as the name of the speech, the year, and who the audience was.
+
+
+## Annotation and Tooltip Scatterplot
+
+<img width="432" height="360" alt="diagram" src="https://github.com/user-attachments/assets/9ee5ba33-6ebe-4c4a-a2b7-8121fad9fe05" />
+
+This visualization was meant to demonstrate my ability to annotate a chart using the MPG data from class.  This chart gave me an understanding of how to edit code to include data in the aesthetics of a chart.  I even dabbled in using the tooltip function but that does not seem to have come through in the uploaded image.  The lesson I a drawing from this chart is actually that I need to become better skilled in sharing the visualizations I produce.  In this case I need to better understand how to upload a chart with a tooltip function to github.  This chart also needs additional text concerning titling and labeling.
+
+## Annotating An Unemployment Line Graph
+
+<img width="1134" height="498" alt="Unemployment_Party" src="https://github.com/user-attachments/assets/a6965694-132a-4183-9772-7de8c917a9a3" />
+
+This chart was my first attempt to annotate a chart using text and color.  It was a useful exercise for getting to know these aesthetic functions as well as clearly arranging a chart to convey the important information.  This graph is rather bland text wise and in subsequent iterations I would embellish the title and other text components to get the viewers attention.
+
+
+## HW 6 1/2: Texas Precipitation by County
 
 <img width="844" height="498" alt="Texas_Rain" src="https://github.com/user-attachments/assets/e748b3c8-7144-4427-9441-59a4adfab892" />
 
 This is a chart created for a class assignment where we began considering color.  I selected brown for the dryer counties and green for the wetter counties as those colors symbolize arid and lush environments respectively.  You may also notice that two counties are not filled with any color.  This was a data wrangling issue I had regarding the spelling of county's name which I missed when merging that data.  I know how the correct the issue but I have not taken the time to do so due to conflicting life commitments.  I do know how to account for it going forward and will display the knowledge with completed charts.
 
-## Entry 4 HW 6 2/2: Maps, Color & And US Gini Coefficient By State (HW 2 Part 1)
+
+## HW 6 2/2: Maps, Color & And US Gini Coefficient By State (HW 2 Part 1)
 
 ### Map A
 <img width="844" height="498" alt="US States" src="https://github.com/user-attachments/assets/aa3baba9-c6c5-43ba-bd56-3408ee0c9d29" />
@@ -54,7 +69,10 @@ This was a class exercise where we began exploring how to create maps in R.  I a
 ###### 4) Sam Houston State University Panel — Annual Gini coefficients for all 50 states and D.C. from 1916 to 2023, useful for time-series analysis.profiles.shsu
 ###### 5) ; SSTI Blog — 2022 data with New York (0.5208) as the highest, followed by Connecticut, Massachusetts, California, and Louisiana.
 
-```
+**Code:**
+<details markdown="1">
+<summary> Click here to see the R code</summary>
+```r
 # US States Gini Coefficient Choropleth Map — Red to Gold Gradient
 # ================================================================
 
@@ -116,7 +134,9 @@ ggplot(data = map_gini, aes(x = long, y = lat, group = group)) +
   ) 
 ```
 
-## Entry 5: Economics: What's a Dollar Worth, The Devaluation of $100  (HW 2 Part 2)
+</details>
+
+## Economics: What's a Dollar Worth, The Devaluation of $100  (HW 2 Part 2)
 
 <img width="844" height="498" alt="What&#39;s a Dollar Worth 1900" src="https://github.com/user-attachments/assets/2bdcdfe8-d261-424d-bcbd-93871e73eba3" />
 
@@ -134,7 +154,10 @@ Anyhow, this is a graphic show the purchasing power of a 1900 dollar today.  A d
 
 ##### The data was (supposedly) pulled from Federal Reserve Economic Data and the Minneapolis FED
 
-```
+**Code:**
+<details markdown="1">
+<summary> Click here to see the R code</summary>
+```r
 # =============================================================================
 # Devaluation of $100: what $100 from 1900 is worth, 1900-2026
 #   Value = $100 x (CPI in 1900 / CPI in each month), shown in 1900 dollars
@@ -231,7 +254,10 @@ p <- ggplot(dollar_value, aes(date, value_100)) +
 print(p)
 ggsave("devaluation_of_100_1900_2026.png", p, width = 12, height = 6.5, dpi = 300, bg = "white")
 write.csv(dollar_value, "devaluation_of_100_1900_2026.csv", row.names = FALSE)
-```
+```r
+
+</details>
+
 
 # A note for Guy
 I would like to learn how to put interactive graphics and dashboards on my page.  Is that up coming in the curriculum or should I see you outside of class time?  The following is the R code for some of my stuff I was messing with this weekend.  I had a blast vibe coding, I hate to say it but I did.  The first image is the amount of wealth needed to by a house in the years 1981 and 1986.  I will write more about it when I next update this page.  I also have some code for interactive graphics and a dashboard I would like to put on this page.  Feel free to run them and let me know what you think!
@@ -241,7 +267,10 @@ I am a big fan of the term "Work Slop" which means sloppy work produced by an AI
 
 ## Housing Market Bubbles Modeler
 
-```
+**Code:**
+<details markdown="1">
+<summary> Click here to see the R code</summary>
+```r
 # =============================================================================
 # What happens when a bubble pops?  Interactive Shiny app for RStudio
 #
@@ -646,9 +675,14 @@ server <- function(input, output, session) {
 shinyApp(ui, server)
 ```
 
+</details>
+
 ## An Economic Bubble Modeler
 
-```
+**Code:**
+<details markdown="1">
+<summary> Click here to see the R code</summary>
+```r
 # =============================================================================
 # What happens when a bubble pops?  Interactive Shiny app for RStudio
 #
@@ -850,10 +884,14 @@ server <- function(input, output, session) {
 
 shinyApp(ui, server)
 ```
+</details>
 
 ## WHEN you bought your house change your reality
 
-```
+**Code:**
+<details markdown="1">
+<summary> Click here to see the R code</summary>
+```r
 # =============================================================================
 # Interactive: how WHEN you bought your house changes the cost-of-living
 # reality you live in
@@ -1173,7 +1211,13 @@ compare_plot <- function(a, b, y_you, y_cmp, view, dollars) {
       config(displaylogo = FALSE)
 }
 
+</details>
 
+
+**Code:**
+<details markdown="1">
+<summary> Click here to see the R code</summary>
+```r
 # ---- Dollar devaluation: how inflation changes a fixed-rate mortgage ----------
 # A fixed-rate mortgage is a debt in dollars. As each dollar buys less, the same
 # payment and the same remaining balance are worth less, while the house tends
@@ -1426,6 +1470,8 @@ server <- function(input, output, session) {
 # Opens wherever RStudio is set to show apps (Run App menu: Window or Viewer Pane)
 runApp(shinyApp(ui, server), launch.browser = getOption("shiny.launch.browser", interactive()))
 ```
+
+</details>
 
 ## HW 7: Color & Accessibility - Gini Coefficient Data
 
